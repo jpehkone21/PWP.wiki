@@ -148,7 +148,7 @@ https://api.api-ninjas.com/v1/quotes
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+To generate the quotes, we will use ChatGPT.
 
 ---
 
