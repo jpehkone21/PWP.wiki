@@ -98,7 +98,7 @@ The characters has been divided to creatures, humans and animals. New characters
 
 ![image](https://github.com/user-attachments/assets/06930cd1-86bb-4059-a429-b55f17413607)
 
-We have 4 models, as seen in the picture above; creatures, humans, animals and quotes. They
+We have 4 models, as seen in the picture above; creatures, humans, animals and quotes. They all have six properties, excluding quotes that have three.
 
 
 ---
