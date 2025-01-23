@@ -148,7 +148,7 @@ https://api.api-ninjas.com/v1/quotes
 
 ---
 
-To generate the quotes, we will use ChatGPT.
+We plan to use AI to generate the quotes for our API.
 
 ---
 
