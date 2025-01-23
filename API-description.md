@@ -92,6 +92,24 @@ This section is important because it outlines the concepts that you will later i
 
 For our API, we are doing Motivation generator. Client can choose if he wants the motivation quote from a creature, animal or human, then they choose the specific individual or random individual from the collection. After choosing the individual they will add their current mood as a parameter, using scale 1 to 5, and then the API will give the user quote fitting that mood.
 
+api
+|------creatures (GET/POST)
+|	   |-----------{creature}  (GET/PUT/DELETE)
+|			|----------quotes  (GET/POST)
+|	                           |----------{id}  (GET/PUT/DELETE)
+|
+|------humans (GET/POST)
+|	   |-----------{human}  (GET/PUT/DELETE)
+|			|----------quotes  (GET/POST)
+|	                           |----------{id}  (GET/PUT/DELETE)
+|					      
+|------animals (GET/POST)
+|	   |-----------{animals}  (GET/PUT/DELETE)
+|			|----------quotes  (GET/POST)
+|	                           |----------{id}  (GET/PUT/DELETE)
+|
+|------quotes (GET)
+
 ---
 
 ## API uses
