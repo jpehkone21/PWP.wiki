@@ -94,6 +94,8 @@ For our API, we are doing Motivation generator. Client can choose if he wants th
 
 ![image](https://github.com/user-attachments/assets/ff81a020-4396-45b6-8554-947bbd242052)
 
+The characters has been divided to creatures, humans and animals. New characters can be added to these categories by the user. User can find the specific characters profile with its information. Specific characters can be edited or deleted. User can get all quotes from specific character or limit the result by giving mood as a parameter also new quotes can be added to the specific character and specific mood. Each quote has an ID and quotes can be edited or deleted by using the set ID.
+
 ---
 
 ## API uses
