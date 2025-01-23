@@ -60,7 +60,8 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-For our API, we are doing Motivation generator. Client can choose if he wants the motivation quote from a creature, animal or human, then they choose the specific individual or random individual from the collection. After choosing the individual they will add their current mood as a parameter, using scale 1 to 5, and then the API will give the user quote fitting that mood.
+The purpose of the project is to create an API, that offers fun quotes from made up characters to give a spark of motivation for the day. 
+This API offers motivational quotes to users. There are quites for different moods, from different characters. Users can create new characters and add new quotes for them. This API could exist as a part of mobile application or browser extention, giving encouraging quotes throughout the day or ask for quote from specific character or for specific mood. The application could offer user fun user interface and automatically generated quotes randomly during the day. By following specific characters, the user will be notified after a new quote has been added. This would create an engaging environment and unifying community around the application and its characters. The browser extention could give pop-up quotes during the day to lighten the mood.
 
 ---
 
@@ -89,7 +90,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+For our API, we are doing Motivation generator. Client can choose if he wants the motivation quote from a creature, animal or human, then they choose the specific individual or random individual from the collection. After choosing the individual they will add their current mood as a parameter, using scale 1 to 5, and then the API will give the user quote fitting that mood.
 
 ---
 
