@@ -117,7 +117,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: jee
+We will have a command-line client in our project. The user will be able to get/edit/delete specific quotes or characters and add new ones. The client asks the user for the parameters and can make a request to the API. One service that could use this API is a mobile application that fetches the API for new quotes automatically.
 
 
 
