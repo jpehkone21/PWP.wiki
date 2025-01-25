@@ -98,7 +98,7 @@ The characters has been divided to creatures, humans and animals. New characters
 
 ![image](https://github.com/user-attachments/assets/06930cd1-86bb-4059-a429-b55f17413607)
 
-We will have these 4 models, as seen in the picture above; creatures, humans, animals and quotes. They all have six properties, excluding quotes that have three. They will be the tables in our database. 
+We will have these 4 models, as seen in the picture above; creatures, humans, animals and quotes. They all have six properties, excluding quotes that have three. They will be the tables in our database. Each character has a unique name and other properties which contain information about the character. The characters can have a "picture" of them, which at this point iare going to be a ascii art. All of them also have a list of quotes, which are stored in a separate table. The quotes are identified with an unique id. The character's name (the one who owns the quote) is also going to be stored with each quote.
 
 
 ---
