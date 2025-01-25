@@ -137,7 +137,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
-We found API called Zen Quotes API (https://zenquotes.io/)
+We found API called Zen Quotes API (https://zenquotes.io/). This API generates quotes from e.g famous people or other authors. User can browse quotes by authors or keywords. When searching for author, it displays all quotes from the author. Same with keywords, it displays all quotes that has the keyword. In the site there is links that displays e.g quote of day or just random quote. This API has it's own website client where users can search the quotes.
 
 
 ---
