@@ -90,11 +90,11 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-For our API, we are doing Motivation generator. Client can choose if he wants the motivation quote from a creature, animal or human, then they choose the specific individual or random individual from the collection. After choosing the individual they will add their current mood as a parameter, using scale 1 to 5, and then the API will give the user quote fitting that mood.
+This API allows users to create made-up characters and add quotes for them, and other users can then find and read these quotes from characters. The characters are divided into creatures, animals and humans. The user can choose if they want the quote from a creature, an animal or a human, then they choose the specific individual or random individual from the collection. After choosing the individual they will add their current mood as a parameter, using scale 1 to 5, and then the API will give the user quote fitting that mood.
 
 ![image](https://github.com/user-attachments/assets/ff81a020-4396-45b6-8554-947bbd242052)
 
-The characters has been divided to creatures, humans and animals. New characters can be added to these categories by the user. User can find the specific characters profile with its information. Specific characters can be edited or deleted. User can get all quotes from specific character or limit the result by giving mood as a parameter also new quotes can be added to the specific character and specific mood. Each quote has an ID and quotes can be edited or deleted by using the set ID.
+The characters has been divided to creatures, humans and animals. New characters can be added to these categories by the user. User can find a specific character's profile with its name. Specific characters can be edited or deleted. User can get all quotes from specific character or limit the results by giving e.g. mood as a parameter. New quotes can be added under the specific character. Each quote has an ID and quotes can be edited or deleted by using the set ID.
 
 ![image](https://github.com/user-attachments/assets/06930cd1-86bb-4059-a429-b55f17413607)
 
