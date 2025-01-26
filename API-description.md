@@ -102,7 +102,7 @@ We will have these 4 models, as seen in the picture above; creatures, humans, an
 
 ![image](https://github.com/user-attachments/assets/3d508698-63dc-4fca-9b31-abe00e431b87)
 
-Above is our first design of the general system architecture.
+Above is our first design of the general system architecture. There is the Web API, the client application, and an auxiliary service. The client application sends HTTP requests to retrieve or modify resources in the server. The Web API processes those requests and generates HTTP responses. 
 
 
 
