@@ -121,7 +121,7 @@ Third model is Animals. This model holds our animal characters, and it has six a
 |quotes|relationship/string|foreign key|quotes of the animal|one-to-many relationship|foreign key|
 
 
-The fourth and last model is Quotes. This model holds all of the quotes we have, and are speicied to the characters. It has six attributes and three relationships.
+The fourth and last model is Quotes. This model holds all of the quotes we have, and are speicied to the characters. It has six attributes and three relationships. Quote can only have one of creature_name, human_name or animal_name at a time. 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -129,9 +129,9 @@ The fourth and last model is Quotes. This model holds all of the quotes we have,
 |id|integer|primary key|identifier for each quote|-|primary key| 
 |quote|string|max length 256, nullable, unique|unique quote|unique|-| 
 |mood|float|not nullable|mood of the specific quote|optional value|-| 
-|creature name|string|foreign key to creatures.name, nullable, ondelete|name of the creature|-|-| 
-|human name|string|foreign key to humans.name, nullable, ondelete|name of the human|-|-|
-|animal name|string|foreign key to animals.name, nullable, ondelete|name of the animal|-|-|
+|creature name|string|foreign key to creatures.name, nullable, ondelete=set_null|name of the creature|-|-| 
+|human name|string|foreign key to humans.name, nullable, ondelete=set_null|name of the human|-|-|
+|animal name|string|foreign key to animals.name, nullable, ondelete=set_null|name of the animal|-|-|
 |creatures|relationship/string|foreign key|relationship to creatures model|one-to-many relationship|foreign key|
 |humans|relationship/string|foreign key|relationship to humans model|one-to-many relationship|foreign key|
 |animals|relationship/string|foreign key|relationship to animals model|one-to-many relationship|foreign key|
@@ -179,13 +179,14 @@ The fourth and last model is Quotes. This model holds all of the quotes we have,
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+The constraint that checks that only one field out of creature_name, human_name or animal_name is given to a quote, is generated with chatGPT. All the other code is self written.  
 
 ---
 
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|database code|Johanna Pehkonen|2h| 
 |||| 
 |||| 
 |||| 
