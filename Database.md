@@ -193,6 +193,6 @@ The constraint that checks that only one field out of creature_name, human_name 
 |:------: |:----------:|:----------------:|
 |database code|Johanna Pehkonen|2h| 
 |design&implementation writing|Iina Nikkarikoski|1,5h| 
-|||| 
+|-|Iiris Kivelä|0h| 
 |||| 
 |||| 
