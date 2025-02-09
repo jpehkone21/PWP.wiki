@@ -77,14 +77,18 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+First model we have is Creatures-model and it has six attributes. This model includes the list of creatures that gives quotes.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|integer|primary key|identifier for each creature|-|primary key| 
+|name|string|max length 32, nullable, unique|unique name for each creature|unique|-| 
+|age|integer|nullable|age for each character|-|-| 
+|picture|string|max length 256, nullable|ASCII image of the creature|-|-| 
+|type|string|max length 128, nullable|type pf the character, e.g. alien|-|-|
+|special force|string|max length 128, nullable|characters special force|-|-|
+|quotes|relationship/string|foreign key|quotes of the character|-|foreign key|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
