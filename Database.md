@@ -136,7 +136,10 @@ The fourth and last model is Quotes. This model holds all of the quotes we have,
 |humans|relationship/string|foreign key|relationship to humans model|one-to-many relationship|foreign key|
 |animals|relationship/string|foreign key|relationship to animals model|one-to-many relationship|foreign key|
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+
+Image of the relations:
+![kuva](https://github.com/user-attachments/assets/ef97c56f-2229-46ec-9e50-386d66b3bfa7)
+
 
 ---
 
