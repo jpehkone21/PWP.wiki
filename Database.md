@@ -138,6 +138,8 @@ The fourth and last model is Quotes. This model holds all of the quotes we have,
 
 
 Image of the relations:
+
+
 ![kuva](https://github.com/user-attachments/assets/ef97c56f-2229-46ec-9e50-386d66b3bfa7)
 
 
@@ -190,7 +192,7 @@ The constraint that checks that only one field out of creature_name, human_name 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |database code|Johanna Pehkonen|2h| 
-|||| 
+|design&implementation writing|Iina Nikkarikoski|1,5h| 
 |||| 
 |||| 
 |||| 
