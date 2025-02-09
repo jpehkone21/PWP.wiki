@@ -77,7 +77,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-First model we have is Creatures-model and it has six attributes. This model includes the list of creatures that gives quotes.
+We have four models, these are creatures, humans, animals and quotes. Below, each model and their attributes has been specified.
+
+
+First model we have is Creatures-model and it has six attributes and one relationship. This model includes the list of creatures that gives quotes.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -88,7 +91,50 @@ First model we have is Creatures-model and it has six attributes. This model inc
 |picture|string|max length 256, nullable|ASCII image of the creature|-|-| 
 |type|string|max length 128, nullable|type pf the character, e.g. alien|-|-|
 |special force|string|max length 128, nullable|characters special force|-|-|
-|quotes|relationship/string|foreign key|quotes of the character|-|foreign key|
+|quotes|relationship/string|foreign key|quotes of the character|one-to-many relationship|foreign key|
+
+Second model is Humans. Overall it is the same as the first one, the type of characters it holds is different, because it is for our human characters. Humans-model has six attributes and one relationship.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|primary key|identifier for each human|-|primary key| 
+|name|string|max length 32, nullable, unique|unique name for each human|unique|-| 
+|age|integer|nullable|age for each human|-|-| 
+|picture|string|max length 256, nullable|ASCII image of the human|-|-| 
+|relation|string|max length 128, nullable|relation of a human, e.g. aunt|-|-|
+|hobby|string|max length 128, nullable|hobby of the human|-|-|
+|quotes|relationship/string|foreign key|quotes of the human|one-to-many relationship|foreign key|
+
+
+Third model is Animals. This model holds our animal characters, and it has six attributes and one relationship.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|primary key|identifier for each animal|-|primary key| 
+|name|string|max length 32, nullable, unique|unique name for each animal|unique|-| 
+|age|integer|nullable|age for each animal|-|-| 
+|picture|string|max length 256, nullable|ASCII image of the animal|-|-| 
+|species|string|max length 128, nullable|specified species of the animal, e.g. moose|-|-|
+|environment|string|max length 128, nullable|environment where the animal lives|-|-|
+|quotes|relationship/string|foreign key|quotes of the animal|one-to-many relationship|foreign key|
+
+
+The fourth and last model is Quotes. This model holds all of the quotes we have, and are speicied to the characters. It has six attributes and three relationships.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|primary key|identifier for each quote|-|primary key| 
+|quote|string|max length 256, nullable, unique|unique quote|unique|-| 
+|mood|float|not nullable|mood of the specific quote|optional value|-| 
+|creature name|string|foreign key to creatures.name, nullable, ondelete|name of the creature|-|-| 
+|human name|string|foreign key to humans.name, nullable, ondelete|name of the human|-|-|
+|animal name|string|foreign key to animals.name, nullable, ondelete|name of the animal|-|-|
+|creatures|relationship/string|foreign key|relationship to creatures model|one-to-many relationship|foreign key|
+|humans|relationship/string|foreign key|relationship to humans model|one-to-many relationship|foreign key|
+|animals|relationship/string|foreign key|relationship to animals model|one-to-many relationship|foreign key|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
