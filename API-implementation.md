@@ -57,7 +57,13 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |Creatures             |api/creatures/|Lists all creatures   |GET, POST  |Implemented in CreatureCollection |
-|Creature              |api/creatures/<creature> |Access a specific creature       |GET, PUT, DELETE |Implemented in CreatureItem   |
+|Creature              |api/creatures/`<creature>` |Access a specific creature       |GET, PUT, DELETE |Implemented in CreatureItem   |
+|Humans             |api/humans/|Lists all humans   |GET, POST  |Implemented in HumanCollection |
+|Human              |api/humans/`<human>` |Access a specific human       |GET, PUT, DELETE |Implemented in HumanItem   |
+|Animals             |api/animals/|Lists all animals   |GET, POST  |Implemented in AnimalCollection |
+|Animal              |api/animals/`<animal>` |Access a specific animal       |GET, PUT, DELETE |Implemented in AnimalItem   |
+|Quotes             |api/creatures/`<creature>`/quotes/   OR  api/humans/`<human>`/quotes/  OR   api/animals/`<animal>`/quotes/|Lists all quotes for a specific character   |GET, POST  |Implemented in QuotesCollection |
+|Quote              |api/creatures/`<creature>`/quotes/`<quote_id>`   OR  api/humans/`<human>`/quotes/`<quote_id>`  OR   api/animals/`<animal>`/quotes/`<quote_id>` |Access a specific quote       |GET, PUT, DELETE |Implemented in QuoteItem   |
 
 ---
 
@@ -134,6 +140,8 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
 
+Writing the tests really helped to spot some small errors in the implementation. Some of these included incorrect response codes, typos in the urls and copypaste errors. When testing manually, we usually only tested adding quotes to one type of character (e.g. creature). With tests, we were able to spot more errors in the human and animal resources that we wouldn't have otherwise noticed. 
+
 ---
 
 ## REST conformance
@@ -152,6 +160,12 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 ---
 
 :pencil2: *Write your text here*
+
+Addressability: Each resource is uniquely identifiable, because they all have unique urls. Creatures, humans and animals are identifiable by their names, and quotes with their id.
+
+Uniform interface: The API implements standart http methods for each resource. For collections GET and POST are implemented, and for individual items GET, PUT and DELETE are implemented.
+
+Stateleness: The application doesn't store any session spesific data, and processes every request independetly. The request will contain all necessary data that is needed to process it.
 
 ---
 
@@ -182,6 +196,18 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 :pencil2: *Write your text here*
 
+We implemented converters for all of our resources. They are implemented in the utils.py file. 
+
+The URL parameters in our API are
+- `<creature>` (specific creature's name)
+- `<human>` (specific human's name)
+- `<animal>` (specific animal's name)
+- `<quote>` (specific quote's id)
+
+Converters in our API work well, because otherwise we would need to convert the URL parameters anyway in most of our methods. All of our resources are also uniquely identifiable, so that also supports us using converters for all resources. Using converters will add overhead to our application, but we don't think it's too much, considering we don't have very long URLs.
+
+
+
 ---
 
 ### Schema Validation
@@ -198,6 +224,31 @@ Write a short description of your JSON schemas, including key decision making fo
 ---
 
 :pencil2: *Write your text here*
+
+We implemented schema validation for all of our resources. We didn't choose to make any major restrictions for the properties at this point. We only defined the allowed data types and required fields. Later we might add some restrictions, for example creature's types or animal's species. 
+
+Creature: 
+- Only Name is required
+- Age must be number
+- Picture, type, special_force must be strings
+- Additional fields are not allowed
+
+Human: 
+- Only name is required
+- Age must be number
+- Picture, relation, hobby must be strings
+- Additional fields are not allowed
+
+Animal: 
+- Only name is required
+- Age must be number
+- Picture, species, environment must be strings
+- Additional fields are not allowed
+
+Quote: 
+- Quote and mood are required
+- Mood must be number
+- Quote must be string
 
 ---
 
@@ -240,15 +291,16 @@ Explain your authentication scheme here. Describe the authentication requirement
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+In the tests, the client() function is made with ChatGPT (marked in the code). Also ChatGPT was used to understand some error messages and give some suggestions how to fix them. In those cases, no code was directly copied, but some suggestions weren used and modified to fit our implementation. 
 
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|API implementation|Johanna Pehkonen|8h| 
+|API implementation|Iina Nikkarikoski|8h| 
+|API implementation|Iiris Kivelä|8h| 
 |||| 
 
 
