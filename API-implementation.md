@@ -142,13 +142,9 @@ In this section it is your responsibility that your API handles requests correct
 
 Writing the tests really helped to spot some small errors in the implementation. Some of these included incorrect response codes, typos in the urls and copypaste errors. When testing manually, we usually only tested adding quotes to one type of character (e.g. creature). With tests, we were able to spot more errors in the human and animal resources that we wouldn't have otherwise noticed. 
 
-Below is the test coverage for all files. Only db_test.py has been implemented.
+Below is the test coverage.
 
-![image](https://github.com/user-attachments/assets/2947eedc-8741-48d3-8960-2eed0d350a77)
-
-These tests have been implemented so far:
-
-![image](https://github.com/user-attachments/assets/92d0a025-4f18-4531-bf35-ea2369273577)
+![image](https://github.com/user-attachments/assets/e8473a7a-c5ed-4d9d-a0c4-c59e6492b7c9)
 
 
 
