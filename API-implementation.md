@@ -56,8 +56,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|Creatures             |api/creatures/|Lists all creatures   |GET, POST  |Implemented in CreatureCollection |
+|Creature              |api/creatures/<creature> |Access a specific creature       |GET, PUT, DELETE |Implemented in CreatureItem   |
 
 ---
 
