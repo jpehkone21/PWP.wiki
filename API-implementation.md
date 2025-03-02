@@ -146,6 +146,11 @@ Below is the test coverage for all files. Only db_test.py has been implemented.
 
 ![image](https://github.com/user-attachments/assets/2947eedc-8741-48d3-8960-2eed0d350a77)
 
+These tests have been implemented so far:
+
+![image](https://github.com/user-attachments/assets/92d0a025-4f18-4531-bf35-ea2369273577)
+
+
 
 ---
 
