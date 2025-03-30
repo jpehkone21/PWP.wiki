@@ -179,11 +179,13 @@ For all resources you must cover:
 
 
 :pencil2: <em>Put the link to your API documentation here</em>
+
 Implementation at: 
 https://github.com/jpehkone21/PWP/blob/main/quotesapi/doc/quotes_api.yml
 
 Access documentation when API is running: 
 http://localhost:5000/apidocs/
+
 ---
 
 ## Use of AI
