@@ -194,7 +194,7 @@ For all resources you must cover:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Writing documentation|Johanna Pehkonen|3h| 
-|Writing documentation|Iina Nikkarikoski|3h| 
-|Writing documentation|Iiris Kivelä|3h| 
+|Writing documentation|Johanna Pehkonen|2h| 
+|Writing documentation|Iina Nikkarikoski|2h| 
+|Writing documentation|Iiris Kivelä|2h| 
 |||| 
