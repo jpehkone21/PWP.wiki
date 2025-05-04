@@ -331,6 +331,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+We used ChatGPT to write some of the repetitive code for the client. For example, we would write the function to post a human, and tell ChatGPT to do the same for creature and animal. 
 
 ---
 
