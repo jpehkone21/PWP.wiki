@@ -42,12 +42,11 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 # Analysis and reflection
 
-## Iina Nikkarikoski
+## Student name
 ---
 
 
-
-:pencil2: *Write the name of the student that wrote this section*
+Iina Nikkarikoski
 
 ---
 ## Future Work
@@ -67,7 +66,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+I would like to improve our client to be web-based because now we only tried to make it to the commanline, which is quite simple, it would be nicer to use as a web page or as standalone application.
+
 
 ---
 
@@ -128,7 +128,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+I think that overall the course were good. I liked the fact that there were multiple meetings with teachers about the project, it made it more clear if we were going to the right direction with the project.
 
 ---
 
