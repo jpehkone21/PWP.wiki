@@ -128,7 +128,14 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+This course was a nice way to get introduced to web apis. It started off simple enough and didn’t move on too quickly to new subjects, but rather had the perfect pace. It’s nice that it is a two period course, so the speed isn’t too fast.
+
+The exercises were well done, not too easy but also not too hard. 
+
+The third exercise was a bit too messy. The VMs were very limited, and even when I followed the instructions, I couldn’t get the exercise done. It could be improved in the future maybe by an added section of common errors etc.
+
+Lastly, the continuous feedback was nice. Easier to fix things when there’s feedback given multiple times during the course, and not just at the end.
+
 
 ---
 
