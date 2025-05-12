@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: Iiris Kivelä
+Iiris Kivelä
 
 ---
 ## Future Work
@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: tekstiä
+tekstiä
 
 ---
 
