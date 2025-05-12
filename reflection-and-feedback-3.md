@@ -108,7 +108,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+I think we managed well with our project, especially because it is our first time implementing web api. In some areas it could be better, but then again, there’s always going to be room for development, and now we know what we would do next time. For example, coming up with this idea for the project was easy and fast, since we knew we wanted something fun to make. So seeing the bigger picture was easy, but there were some difficulties implementing the api exactly as we had originally planned. Like the quotes and their relations to the characters. With more time and experience, that could’ve been implemented a bit better probably. But no other major issues.
 
 ---
 
