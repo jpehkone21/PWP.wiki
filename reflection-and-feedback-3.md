@@ -143,14 +143,15 @@ Lastly, the continuous feedback was nice. Easier to fix things when there’s fe
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+I used Chat GPT for some code snippets that I couldn’t find help for on lovelace or the internet. Also if I had some errors testing the api, I asked Chat GPT to help overcome those.
+
 
 ---
 
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|||| 
+|Writing the reflection|2h|| 
 |||| 
 |||| 
 |||| 
