@@ -144,7 +144,7 @@ Lastly, the continuous feedback was nice. Easier to fix things when there’s fe
 
 ---
 
-I used Chat GPT for some code snippets that I couldn’t find help for on lovelace or the internet. Also if I had some errors testing the api, I asked Chat GPT to help overcome those.
+
 
 
 ---
