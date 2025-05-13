@@ -64,9 +64,11 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
+There are a few things we could improve in our api. One improvement/addition that could be made is the addition of OpenAi to the api to generate the characters and quotes. We were planning on implementing this but due to the lack of time we didn't add it. 
 
+I would like to improve our client to be web-based or stand alone application because now we only tried to make it to the commanline, which is quite simple, it would more clear to use with better user interface.
 
-I would like to improve our client to be web-based because now we only tried to make it to the commanline, which is quite simple, it would be nicer to use as a web page or as standalone application.
+There are also some things in the architecture that might need a change. We have quite a lot repetition in the code, because we created three individual resources (animal, creature, human). Maybe these three could have been made in to one general resource or some type of parent class that could reduce the repetition.
 
 
 ---
@@ -87,7 +89,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+I would focus more to the architecture, to design and test it better so that it would be efficient, clear and general enough so that future changes would be easy to implement. Also to make better user interface for the api, instead of the commanline client.
 
 ---
 
@@ -107,8 +109,7 @@ Comment where you encountered the main difficulties while doing your project wor
 </details>
 
 ---
-
-:pencil2: *Write here your text*
+The main problem we had was with relation between quote and character in the database. We used foreign key to all three resources, because we wanted the quote to only belong to one of the three resurces. But other than that, I would say the project wasn't too easy or too difficult, it had just enough challenge.
 
 ---
 
@@ -128,7 +129,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-I think that overall the course were good. I liked the fact that there were multiple meetings with teachers about the project, it made it more clear if we were going to the right direction with the project.
+I think that overall the course were good. I liked the fact that there were multiple meetings with teachers about the project, it made it more clear if we were going to the right direction with the project. But I don't think that it is necessary to the meetings being all in-person, and when one person was away the others had to come to be in-person, it would've been easier if everyone had been online. Some of the exercises that included the virtual machines were too complicated and the amount of vms that could be created at once was way too low.
 
 ---
 
@@ -143,7 +144,7 @@ I think that overall the course were good. I liked the fact that there were mult
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|||| 
+|Iina Nikkarikoski|writing|1,5h| 
 |||| 
 |||| 
 |||| 
