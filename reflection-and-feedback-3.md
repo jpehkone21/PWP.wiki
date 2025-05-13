@@ -67,7 +67,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-tekstiä
+I like what we managed to do for our project and wouldn’t change anything drastically. As a group we would’ve liked to have a web page for our API, but we only have a command line client. Also if we would’ve had some kind of UI, it would’ve been nice to have pictures for every created character. 
+
 
 ---
 
