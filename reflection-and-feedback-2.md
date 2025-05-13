@@ -144,7 +144,7 @@ I think that overall the course were good. I liked the fact that there were mult
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|Iina Nikkarikoski|writing|1,5h| 
+|writing|1,5h|| 
 |||| 
 |||| 
 |||| 
