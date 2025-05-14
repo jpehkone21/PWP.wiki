@@ -147,6 +147,11 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 We found API called Zen Quotes API (https://zenquotes.io/). This API generates quotes from e.g famous people or other authors. User can browse quotes by authors or keywords. When searching for author, it displays all quotes from the author. Same with keywords, it displays all quotes that has the keyword. In the site there is links that displays e.g quote of day or just random quote. This API has it's own website client where users can search the quotes.
 
+Justification:
+The Zen Quotes API is a REST API because it uses simple HTTP requests (like GET) to fetch quotes. It doesn’t store any information between requests - each one is independent. The API sends back data without needing any special procedures. This explains why the Zen Quotes API is classified as a REST API.
+
+Client:
+An example client that uses the Zen Quotes API could be a mobile app that displays a new quote each day.
 
 ---
 
