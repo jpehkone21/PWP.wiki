@@ -343,6 +343,6 @@ We used ChatGPT to write some of the repetitive code for the client. For example
 |:------: |:----------:|:----------------:|
 |writing, starting client develoment| Iina Nikkarikoski |2h| 
 |making client| Johanna Pehkonen|2,5h| 
-|writing, planning client| Iiris Kiveä |2h| 
+|writing, planning client| Iiris Kivelä |2h| 
 |||| 
 |||| 
