@@ -63,12 +63,9 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-The application is quotes giving API that works on commanline client. There are animals, creatures and humans that can give a quote for the user. The user can get, post, edit and delete a quote and the character that is giving the quote. 
+The application is quotes giving API that works on commanline client. There are animals, creatures and humans that can give a quote for the user. The user can get, post, edit and delete a quote and the character that is giving the quote. The characters and quotes are stored in database.
 
-The goal is to create api that is easy to use and would add positivity to people's days. We thought people would like to get creative and funny quotes to make their day better. They can create their favourite characters and be as creative they can. 
-
-
-functionality?
+The goal is to create API that is easy to use and would add positivity to people's days. We thought people would like to get creative and funny quotes to make their day better. They can create their favourite characters and be as creative they can. 
 
 ---
 
