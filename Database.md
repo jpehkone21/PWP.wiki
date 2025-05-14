@@ -140,7 +140,7 @@ The fourth and last model is Quotes. This model holds all of the quotes we have,
 Image of the relations:
 
 
-![kuva](https://github.com/user-attachments/assets/ef97c56f-2229-46ec-9e50-386d66b3bfa7)
+![image](https://github.com/user-attachments/assets/f15efe89-7251-42ae-b39c-74fdada3e6c9)
 
 
 ---
